@@ -279,7 +279,7 @@
     }
 
     zone.addEventListener("pointermove", e => {
-      const b = noBtn.getBoundingClientRect();
+      const b =  noBtn.getBoundingClientRect();
       const d = Math.hypot(
         (b.left + b.width / 2) - e.clientX,
         (b.top + b.height / 2) - e.clientY
@@ -300,5 +300,6 @@
   </script>
 </body>
 </html>
+
 
 
